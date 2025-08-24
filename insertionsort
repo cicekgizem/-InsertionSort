@@ -1,0 +1,21 @@
+[22,27,16,2,18,6] -> Insertion Sort
+Başlangıç: [22, 27, 16, 2, 18, 6]
+27 → 22 ile karşılaştırılır, doğru yerde → [22, 27, 16, 2, 18, 6]
+16 → 27 ve 22 ile karşılaştırılır, yer değiştirilir → [16, 22, 27, 2, 18, 6]
+2 → 27, 22, 16 ile karşılaştırılır → [2, 16, 22, 27, 18, 6]
+18 → 27, 22 ile karşılaştırılır → [2, 16, 18, 22, 27, 6]
+6 → 27, 22, 18, 16 ile karşılaştırılır → [2, 6, 16, 18, 22, 27]
+
+Big-O Gösterimi:
+Best Case: O(n) (dizi zaten sıralı ise)
+Average Case: O(n^2)
+Worst Case: O(n^2)
+
+18 dizide ortada, bu Average Case kapsamına girer.
+
+[7,3,5,8,2,9,4,15,6] dizisinin Selection Sort'a göre ilk 4 adımını yazınız.
+Başlangıç: [7,3,5,8,2,9,4,15,6]
+En küçük 2 → başa al → [2,3,5,8,7,9,4,15,6]
+2. pozisyondaki eleman zaten en küçük → [2,3,5,8,7,9,4,15,6]
+3. pozisyondaki eleman (5) zaten doğru → [2,3,5,8,7,9,4,15,6]
+4. pozisyondaki en küçük eleman 4 → yer değiştir → [2,3,5,4,7,9,8,15,6]
